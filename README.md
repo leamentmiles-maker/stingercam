@@ -6,6 +6,7 @@ install and start commands below <img width="1920" height="1080" alt="Screenshot
 <img width="1920" height="1080" alt="Screenshot_2026-12-15_17_06_41" src="https://github.com/user-attachments/assets/be7fd367-6f8b-4d46-9503-26238598b039" />
 <img width="1920" height="1080" alt="Screenshot_2026-12-15_17_06_33" src="https://github.com/user-attachments/assets/4d1ee264-c229-474f-ac10-385fadb4910b" />
 
+clone git https://github.com/leamentmiles-maker/stingercam.git
 
 sudo apt install -y ffmpeg python3-pyqt5 python3-xlib xinput pulseaudio-utils
 
